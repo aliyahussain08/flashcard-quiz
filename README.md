@@ -2,7 +2,7 @@
 
 A command-line flashcard quiz in Python that tests you on questions and tracks your score.
 
-I built this to help me revise for my OCR A Level Business Studies, and to practise my Python skills outside of GCSE Computer Science.
+I built this to help me revise for my A Level Business Studies, and to practise my Python skills outside of GCSE Computer Science.
 
 ## How it works
 
